@@ -1,0 +1,43 @@
+<?php 
+session_start(); 
+?> 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="contenedorLogin">
+        <form class="form" method="POST" action="php/register.php">
+            <h1>Crea una cuenta en la Ferretería Don Toño</h1>
+         
+            <div class="inputblock">
+                <label for="nombre">Nombre Completo</label>
+                <input type="text" class="inputs" id="nombre" 
+                       placeholder="Nombre Apellido" name="nombre" required>
+            </div>
+           
+            <div class="inputblock">
+                <label for="correo">Email address</label>
+                <input type="email" class="inputs" id="correo" 
+                       placeholder="name@example.com" name="correo" required>
+            </div>
+            
+            <div class="inputblock">
+                <label for="password">Password</label>
+                <input type="password" class="inputs" id="password" 
+                       placeholder="Password" name="password" required>
+            </div>
+            
+            <div class="inputblock">
+                <button class="btn btn-primary" type="submit">Registrarse</button>
+                <p class="mt-5 mb-3 text-body-secondary">© 2017–2025</p>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
